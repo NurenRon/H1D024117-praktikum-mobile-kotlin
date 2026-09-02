@@ -1,4 +1,4 @@
-# Tugas Pertemuan 1 - Pemrograman Bergerak
+# Tugas Pertemuan 1 - Pemrograman Mobile
 
 ## Data Mahasiswa
 - **Nama:Daffa Salman Fauzan Santoso** 
